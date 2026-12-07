@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Inbox</string>
+    <string name="personal">Personal</string>
+    <string name="transactions">Transactions</string>
+    <string name="promotions">Promotions</string>
+    <string name="otp">OTP</string>
+    <string name="spam">Spam</string>
+    <string name="all">All</string>
+    <string name="search_hint">Search messages…</string>
+    <string name="set_as_default">Set as default SMS app</string>
+    <string name="permission_required">SMS permission is required to organize your messages</string>
+    <string name="no_messages">No messages in this category</string>
+    <string name="reminders">Reminders</string>
+    <string name="settings">Settings</string>
+</resources>
